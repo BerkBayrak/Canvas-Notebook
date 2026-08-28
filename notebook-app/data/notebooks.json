@@ -1,0 +1,26 @@
+[
+    {
+        "id": "nb_gettingstart",
+        "title": "Getting Started",
+        "description": "A quick tour of what Canvas Notebook can do",
+        "created_at": "2026-08-28T09:10:00Z",
+        "updated_at": "2026-08-28T09:10:00Z",
+        "canvas": { "x": 60, "y": 60, "zoom": 0.85 }
+    },
+    {
+        "id": "nb_exampleboard",
+        "title": "Example Board",
+        "description": "A simple project board built with notes",
+        "created_at": "2026-08-28T09:05:00Z",
+        "updated_at": "2026-08-28T09:05:00Z",
+        "canvas": { "x": 40, "y": 40, "zoom": 1 }
+    },
+    {
+        "id": "nb_personal01",
+        "title": "Personal",
+        "description": "Everyday notes",
+        "created_at": "2026-08-28T09:00:00Z",
+        "updated_at": "2026-08-28T09:00:00Z",
+        "canvas": { "x": 0, "y": 0, "zoom": 1 }
+    }
+]
